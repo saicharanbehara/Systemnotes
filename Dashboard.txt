@@ -1,0 +1,9 @@
+Module Name : Dashboard
+
+When user enters from the login this will be the home screen page where user can see top bar , dashboard and floating icon for chatbot
+
+where top bar consist of the  Dashboard , Database , Admin Panel , Mission , Model Playground , EOB Management , Profile Icon to navigate between their modules and sub modules 
+
+When it comes to Dashboard it Divided for two systems AI - Tipe (Moving Vessel) and AI Seed (Centralized System). this card based widgets where present where user can rearrange them and adjust them according to the size having an opition to which should be shown and which is not shown and can be pinned . In card Widgets we provide summary of the modules to understand overall status of the application from the dashboard which graph visualization, mathematic analystics 
+
+the presence of card 
